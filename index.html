@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaidehi Patil</title>
+<meta name="description" content="Vaidehi Patil: integration, automation and aviation systems work in Dallas-Fort Worth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: her own portfolio, methodical, quietly aviation and automation
+   IDEA a flight manual on a chart table: waypoints, instrument ticks, runway markings, pipelines
+   PICTURE her career as a flight path with a small plane on the last leg; a faint compass rose behind the results panel
+   COLOUR white, violet ink, deep purple #4a2580 leads, lavender fields, aviation orange #d9701a for status only
+   TYPE Barlow Semi Condensed (signage) + Barlow
+   LAYOUT laptop: name left, instrument panel right, flight path full width, then sections in one long page; phone: stacked */
+:root{--bg:#fff;--ink:#1d1530;--mute:#5b5270;--rule:#e1d9ee;--field:#f4f0fa;--pur:#4a2580;--deep:#261544;--org:#d9701a;--on:#fff;--hh:74px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#13101b;--ink:#ece8f4;--mute:#a9a0bb;--rule:#2f2741;--field:#1c1728;--pur:#b892f2;--deep:#22183a;--org:#f29a4a;--on:#13101b}}
+:root[data-theme=dark]{--bg:#13101b;--ink:#ece8f4;--mute:#a9a0bb;--rule:#2f2741;--field:#1c1728;--pur:#b892f2;--deep:#22183a;--org:#f29a4a;--on:#13101b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:var(--pur);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,Arial,sans-serif;font-weight:600;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(40px,5.6vw,64px);line-height:1.02}
+h2{font-size:30px;line-height:1.15}
+h3{font-size:20px;line-height:1.25}
+p{margin:0 0 12px}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.num{font-variant-numeric:tabular-nums}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:var(--hh)}
+.brand{font:600 20px "Barlow Semi Condensed",Arial,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--mute);font-weight:500;margin-left:10px}
+.tabs{display:flex;gap:2px;justify-content:center;flex:1}
+.tabs a{position:relative;flex:none;padding:8px 11px;color:var(--mute);text-decoration:none;font-size:16px;font-weight:500;border-radius:4px;transition:color .2s,background .2s}
+.tabs a:hover{color:var(--ink);background:var(--field)}
+.tabs a::after{content:"";position:absolute;left:11px;right:11px;bottom:-17px;height:3px;background:var(--pur);transform:scaleX(0);transition:transform .25s ease-out}
+.tabs a[aria-current=true]{color:var(--pur);font-weight:600}
+.tabs a[aria-current=true]::after{transform:scaleX(1)}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--org);transform-origin:left;transform:scaleX(0)}
+.btn{display:inline-block;padding:10px 18px;border-radius:4px;font:600 15px Barlow,Arial,sans-serif;text-decoration:none;border:1.5px solid var(--pur);white-space:nowrap;transition:background .2s,color .2s}
+.btn.solid{background:var(--pur);color:var(--on)}
+.btn.line{color:var(--pur)}
+.btn.line:hover{background:var(--field)}
+.hero{padding-block:clamp(36px,5vw,64px) 28px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+.status{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mute);margin-bottom:18px}
+.dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--org);animation:ping 2.4s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--org) 55%,transparent)}80%,100%{box-shadow:0 0 0 9px transparent}}
+.role{font:500 22px/1.35 "Barlow Semi Condensed",Arial,sans-serif;color:var(--pur);margin:12px 0 16px}
+.intro{color:var(--mute);max-width:56ch}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.instr{position:relative}
+.rose{position:absolute;left:50%;top:50%;width:110%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:0;pointer-events:none}
+.rose svg{width:100%;height:100%;animation:turn 240s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.rose line,.rose circle{stroke:var(--pur);stroke-opacity:.14;fill:none}
+.rose text{fill:var(--pur);fill-opacity:.3;font:600 9px Barlow,Arial,sans-serif}
+.panel{position:relative;z-index:1;background:var(--deep);color:#fff;border-radius:10px;padding:8px 22px 14px}
+.panel-h{display:flex;justify-content:space-between;font-size:14px;color:#cbbbe6;padding:10px 0 6px}
+.tape{height:12px;border-bottom:1px solid #4a3a6a;background:repeating-linear-gradient(90deg,#6b5a8f 0 1px,transparent 1px 10px) bottom/100% 5px no-repeat,repeating-linear-gradient(90deg,#9d8bc4 0 1px,transparent 1px 50px) bottom/100% 11px no-repeat}
+.read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.read div{padding:16px 0 8px}
+.read div:nth-child(odd){padding-right:18px;border-right:1px solid #4a3a6a}
+.read div:nth-child(even){padding-left:18px}
+.read div:nth-child(-n+2){border-bottom:1px solid #4a3a6a;padding-bottom:16px}
+.read b{display:block;font:600 40px/1.05 "Barlow Semi Condensed",Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.read span{display:block;font-size:15px;color:#e6dcf5;margin-top:4px}
+.read small{display:block;font-size:13px;color:#b9a8d6}
+.path{padding-block:12px 48px}
+.path h2{font:500 15px Barlow,Arial,sans-serif;color:var(--mute);margin-bottom:6px}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.route li{position:relative;text-align:center;padding:30px 6px 0;font-size:15px;animation:in .5s ease-out both}
+.route li:nth-child(2){animation-delay:.1s}.route li:nth-child(3){animation-delay:.2s}.route li:nth-child(4){animation-delay:.3s}.route li:nth-child(5){animation-delay:.4s}.route li:nth-child(6){animation-delay:.5s}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.route li::before{content:"";position:absolute;top:13px;left:calc(50% - 6px);width:12px;height:12px;background:var(--pur);transform:rotate(45deg);z-index:1}
+.route li:not(:last-child)::after{content:"";position:absolute;top:18px;left:50%;width:100%;height:2px;background:var(--pur)}
+.route li:nth-child(5)::after{background:repeating-linear-gradient(90deg,var(--org) 0 8px,transparent 8px 14px)}
+.route li.next::before{background:var(--bg);border:2px solid var(--org)}
+.plane{position:absolute;top:8px;left:calc(50% + 8px);width:22px;height:22px;fill:var(--org);z-index:2;animation:fly 2.2s .8s ease-in-out both}
+@keyframes fly{from{left:calc(50% + 8px)}to{left:calc(150% - 46px)}}
+.route b{display:block;font-weight:600}
+.route span{display:block;color:var(--mute);font-size:14px}
+.route .yr{color:var(--pur);font-weight:600;font-variant-numeric:tabular-nums}
+.route .next .yr{color:var(--org)}
+.sec{padding-block:52px 48px;scroll-margin-top:calc(var(--hh) + 8px)}
+.sec>.wrap{position:relative}
+.sec>.wrap::before{content:"";position:absolute;top:-52px;left:0;right:0;height:2px;background:repeating-linear-gradient(90deg,var(--rule) 0 28px,transparent 28px 44px)}
+.sh{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:center;margin-bottom:26px}
+.sh i{width:30px;height:30px;display:grid;place-items:center;font:600 14px Barlow,Arial,sans-serif;font-style:normal;color:var(--pur);position:relative}
+.sh i::before{content:"";position:absolute;inset:4px;border:2px solid var(--pur);transform:rotate(45deg);border-radius:2px}
+.sh p{grid-column:2;color:var(--mute);margin:4px 0 0;font-size:16px}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font:500 14px Barlow,Arial,sans-serif;color:var(--mute);padding:0 16px 10px 0;border-bottom:2px solid var(--ink)}
+td{padding:14px 16px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td:first-child,th:first-child{padding-left:8px}
+tbody tr{transition:background .2s}
+tbody tr:hover{background:var(--field)}
+td b{font-weight:600}
+.when{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute)}
+.co{white-space:nowrap}
+.note{background:var(--field);border-radius:6px;padding:20px 22px;font-size:16px;margin-top:28px}
+.note h3{font-size:17px;margin-bottom:6px}
+.steps{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st}
+.steps li{counter-increment:st;position:relative;background:var(--bg);border-radius:4px;padding:12px 14px;font-size:15px;display:grid;grid-template-columns:24px minmax(0,1fr)}
+.steps li::before{content:counter(st);font-weight:600;color:var(--pur)}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:-12px;top:50%;width:12px;height:2px;background:var(--pur)}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.case{border:1px solid var(--rule);border-radius:6px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.case:hover{border-color:var(--pur);transform:translateY(-2px)}
+.ch{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--field);padding:9px 18px;font-size:14px;color:var(--mute);border-bottom:1px solid var(--rule);border-radius:6px 6px 0 0}
+.ch i{font-style:normal;font-weight:600;color:var(--pur);font-variant-numeric:tabular-nums}
+.case h3{padding:16px 18px 4px}
+.flow{position:relative;display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px 14px;margin:10px 18px 16px 42px;font-size:16px}
+.flow::before{content:"";position:absolute;left:-19px;top:9px;bottom:12px;width:2px;background:var(--rule)}
+.flow dt{position:relative;font-size:14px;font-weight:600;color:var(--mute);padding-top:1px}
+.flow dt::before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;border:2px solid var(--pur);background:var(--bg)}
+.flow dt.after{color:var(--org)}
+.flow dt.after::before{border-color:var(--org);background:var(--org)}
+.flow dd{margin:0}
+.tools{margin-top:auto;padding:10px 18px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.proj{grid-template-columns:repeat(3,minmax(0,1fr))}
+.proj .case p{margin:8px 18px 14px;font-size:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.two h3{margin-bottom:12px}
+.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.list li span{color:var(--mute);font-size:15px}
+.list li .when{text-align:right}
+.list p{grid-column:1/-1;margin:2px 0 0;font-size:15px;color:var(--mute)}
+.contact{position:relative;overflow:hidden;background:var(--deep);color:#fff;border-radius:10px;padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px}
+.contact::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,#fff 0 24px,transparent 24px 40px);opacity:.14}
+.contact h2{margin-bottom:10px}
+.contact p{color:#ddd0f0}
+.contact .btn.solid{background:#fff;color:#3a1d66;border-color:#fff}
+.contact .btn.line{color:#fff;border-color:#fff}
+.contact .btn.line:hover{background:#3a2a5c}
+.ways{display:grid;gap:12px;font-size:16px;align-content:start;font-feature-settings:"calt" 0}
+.ways div{display:grid;grid-template-columns:80px minmax(0,1fr);border-bottom:1px solid #4a3a6a;padding-bottom:10px}
+.ways span{color:#b9a8d6;font-size:14px;padding-top:2px}
+.ways a{color:#fff;overflow-wrap:anywhere}
+footer{padding-block:24px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:1060px){:root{--hh:118px}.top .wrap{flex-wrap:wrap;padding-top:12px;gap:8px 16px}.brand{margin-right:auto}.tabs{order:3;width:100%;flex:none;justify-content:flex-start;overflow-x:auto;margin:0 -11px}.tabs a{padding:8px 11px 12px}.tabs a::after{bottom:0}}
+@media (max-width:860px){.hero .wrap,.contact{grid-template-columns:minmax(0,1fr)}.proj{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li::after{display:none}.co{white-space:normal}.rose{display:none}
+.stack thead{display:none}.stack tr{display:grid;padding:12px 0;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px}.stack td::before{content:attr(data-l);font-size:14px;color:var(--mute)}.stack td.when{white-space:normal}}
+@media (max-width:640px){.cases,.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}h2{font-size:26px}.brand span{display:none}.read b{font-size:32px}
+.route{grid-template-columns:minmax(0,1fr)}.route li{text-align:left;padding:0 0 18px 34px}.route li::before{top:6px;left:3px}.route li:not(:last-child)::after{top:12px;left:8px;width:2px;height:100%}.route li:nth-child(5)::after{background:repeating-linear-gradient(180deg,var(--org) 0 8px,transparent 8px 14px)}.plane{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.plane{left:calc(150% - 46px)}}
+</style>
+</head>
+<body>
+<header class="top pad">
+  <div class="wrap">
+    <a class="brand" href="#top">Vaidehi Patil</a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#overview">Overview</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn solid" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
+
+<main id="top">
+<section class="hero pad">
+  <div class="wrap">
+    <div>
+      <p class="status"><span class="dot"></span>Open to full-time roles in Dallas–Fort Worth or on relocation</p>
+      <h1>Vaidehi Patil</h1>
+      <p class="role">Integration, automation and aviation systems</p>
+      <p class="intro">I build the connections between business systems and automate the steps people used to do by hand. Most recently, I ran the ERP and online store integrations for an aviation parts business at Van Bortel Aircraft. I have a master's in computer science from UT Dallas.</p>
+      <div class="acts"><a class="btn solid" href="#work">See my work</a><a class="btn line" href="#contact">Contact me</a></div>
+    </div>
+    <div class="instr">
+      <div class="rose" id="rose" aria-hidden="true"></div>
+      <div class="panel" aria-label="Key results">
+        <div class="panel-h"><span>Key results</span><span>2024–2026</span></div>
+        <div class="tape"></div>
+        <div class="read">
+          <div><b data-n="227" data-s="K">227K</b><span>aviation parts moved in-house</span><small>with zero downtime</small></div>
+          <div><b data-n="15" data-p="~" data-s=" min">~15 min</b><span>for new sales leads</span><small>down from 1–2 days</small></div>
+          <div><b data-n="14" data-p="$" data-s="K">$14K</b><span>integration delivered</span><small>Williams Sonoma, at OPEX</small></div>
+          <div><b>40–50%</b><span>potential Azure savings</span><small>found in a cost review</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="path pad" aria-label="Career path">
+  <div class="wrap">
+    <h2>Flight path</h2>
+    <ol class="route">
+      <li><span class="yr">2023</span><b>CREATEs</b><span>Full stack developer</span></li>
+      <li><span class="yr">2024</span><b>Emirates</b><span>Software engineer</span></li>
+      <li><span class="yr">2025</span><b>Emerson</b><span>Sponsor data project</span></li>
+      <li><span class="yr">2025–26</span><b>OPEX</b><span>Automation engineer</span></li>
+      <li><svg class="plane" viewBox="0 0 24 24" aria-hidden="true"><path transform="rotate(90 12 12)" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span class="yr">2026</span><b>Van Bortel Aircraft</b><span>ERP and integrations</span></li>
+      <li class="next"><span class="yr">2027</span><b>Next role</b><span>Your team?</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec pad" id="overview">
+  <div class="wrap">
+    <div class="sh"><i>1</i><h2>Overview</h2><p>The four kinds of work I do, and where I've done them.</p></div>
+    <div class="tbl"><table class="stack">
+      <thead><tr><th>Area</th><th>What it means</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Area"><b>Integration</b></td><td data-l="What">Getting systems to share data reliably</td><td data-l="Where">Van Bortel, OPEX</td></tr>
+        <tr><td data-l="Area"><b>Automation</b></td><td data-l="What">Turning manual steps into tools and scheduled jobs</td><td data-l="Where">OPEX, Van Bortel</td></tr>
+        <tr><td data-l="Area"><b>Data and reporting</b></td><td data-l="What">Reports and dashboards people actually use</td><td data-l="Where">Emirates, Emerson, A1 Americas</td></tr>
+        <tr><td data-l="Area"><b>Delivery</b></td><td data-l="What">Requirements, sprints and working with vendors</td><td data-l="Where">Van Bortel, Emirates</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note">
+      <h3>How I work</h3>
+      <p style="margin:0">I'm a methodical person. I like clear steps, clean records and checking my work before it ships. My usual order:</p>
+      <ol class="steps"><li>Talk to the people who use the system</li><li>Write down what they need</li><li>Build in small steps they can check</li><li>Add checks and a record of every change</li></ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec pad" id="experience">
+  <div class="wrap">
+    <div class="sh"><i>2</i><h2>Experience</h2><p>Kept like a logbook: newest first.</p></div>
+    <div class="tbl"><table class="stack">
+      <thead><tr><th>Period</th><th>Company</th><th>Role</th><th>What I did</th></tr></thead>
+      <tbody>
+        <tr><td class="when" data-l="Period">Oct – Dec 2026</td><td class="co" data-l="Company"><b>Van Bortel Aircraft</b></td><td data-l="Role">Software Developer (Contract), ERP and Integrations</td><td data-l="Work">Owned the ERP and online store integration, led the platform move from a vendor, built lead pipelines, and ran an Azure access and cost review.</td></tr>
+        <tr><td class="when" data-l="Period">Sep 2026 – now</td><td class="co" data-l="Company"><b>A1 Americas</b></td><td data-l="Role">Data Analytics Trainee</td><td data-l="Work">Analyze business and operations data, and build recurring reports and dashboards.</td></tr>
+        <tr><td class="when" data-l="Period">May 2025 – Aug 2026</td><td class="co" data-l="Company"><b>OPEX Corporation</b></td><td data-l="Role">Automation Engineer</td><td data-l="Work">Built install and upgrade tooling for warehouse software, and delivered the Williams Sonoma Perfect Pick integration.</td></tr>
+        <tr><td class="when" data-l="Period">Jun – Aug 2024</td><td class="co" data-l="Company"><b>Emirates</b></td><td data-l="Role">Software Engineer</td><td data-l="Work">Built a Skill Matrix app to track team skills, from requirements to launch, plus Power BI reports for managers.</td></tr>
+        <tr><td class="when" data-l="Period">May – Aug 2023</td><td class="co" data-l="Company"><b>CREATEs research center</b></td><td data-l="Role">Full Stack Developer</td><td data-l="Work">Led a web app for New Jersey transportation systems and deployed it to Microsoft Azure.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="sec pad" id="work">
+  <div class="wrap">
+    <div class="sh"><i>3</i><h2>Selected work</h2><p>Each one runs the same three steps: before, action, after.</p></div>
+    <div class="cases">
+      <article class="case"><div class="ch"><i>3.1</i><span>Van Bortel Aircraft</span><span class="num">2026</span></div><h3>Moved a 227K-part online store in-house</h3>
+        <dl class="flow"><dt>Before</dt><dd>The aviation parts store (about 8.7M requests a month) was run by an outside vendor.</dd><dt>Action</dt><dd>Planned and led the move of 19 Azure resources, 2 code repositories and billing.</dd><dt class="after">After</dt><dd>The company owns its platform, and customers saw zero downtime.</dd></dl>
+        <div class="tools">Azure, project planning, vendor handover</div></article>
+      <article class="case"><div class="ch"><i>3.2</i><span>Van Bortel Aircraft</span><span class="num">2026</span></div><h3>Kept the ERP and store in sync, with FAA certificates</h3>
+        <dl class="flow"><dt>Before</dt><dd>Stock, prices and orders had to match between the Quantum ERP and the website.</dd><dt>Action</dt><dd>Owned the integration, including automatic uploads of FAA 8130-3 airworthiness certificates.</dd><dt class="after">After</dt><dd>Part records stayed accurate and traceable for every buyer.</dd></dl>
+        <div class="tools">.NET, Oracle, FAA 8130-3</div></article>
+      <article class="case"><div class="ch"><i>3.3</i><span>Van Bortel Aircraft</span><span class="num">2026</span></div><h3>Sales leads in minutes, not days</h3>
+        <dl class="flow"><dt>Before</dt><dd>New leads from the CRM and ERP took 1–2 days to reach the email team.</dd><dt>Action</dt><dd>Built automated pipelines into MailerLite.</dd><dt class="after">After</dt><dd>Leads arrived in about 15 minutes.</dd></dl>
+        <div class="tools">Zoho Flow, .NET, Hangfire, MailerLite</div></article>
+      <article class="case"><div class="ch"><i>3.4</i><span>OPEX Corporation</span><span class="num">2025–26</span></div><h3>One repeatable install for warehouse software</h3>
+        <dl class="flow"><dt>Before</dt><dd>Installing and upgrading the Cortex Services Bundle took many manual steps.</dd><dt>Action</dt><dd>Built a Go tool that runs it as one workflow, with system checks and a report for every upgrade.</dd><dt class="after">After</dt><dd>Problems were caught before reaching live warehouses, with a record of each release.</dd></dl>
+        <div class="tools">Go, automation, release reports</div></article>
+      <article class="case"><div class="ch"><i>3.5</i><span>OPEX Corporation</span><span class="num">2025</span></div><h3>Williams Sonoma Perfect Pick data export</h3>
+        <dl class="flow"><dt>Before</dt><dd>A third party needed raw performance data from the Perfect Pick system.</dd><dt>Action</dt><dd>Built a scheduled PowerShell job that exports and delivers the statistics.</dd><dt class="after">After</dt><dd>A $14,000 integration, with data arriving reliably.</dd></dl>
+        <div class="tools">PowerShell, scheduled jobs</div></article>
+      <article class="case"><div class="ch"><i>3.6</i><span>Emerson (sponsor project)</span><span class="num">2025</span></div><h3>Flame arrester test data platform</h3>
+        <dl class="flow"><dt>Before</dt><dd>Design, test and simulation data sat in separate places.</dd><dt>Action</dt><dd>Built one MySQL database and an app comparing simulations to real tests (RMSE).</dd><dt class="after">After</dt><dd>Engineers saw in one place how well simulations matched tests.</dd></dl>
+        <div class="tools">MySQL, Python, data analysis</div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec pad" id="projects">
+  <div class="wrap">
+    <div class="sh"><i>4</i><h2>Projects</h2><p>Built while mentoring with the Artificial Intelligence Society, 2023–2024. Code on <a href="https://github.com/vaidehipatill">GitHub</a>.</p></div>
+    <div class="cases proj">
+      <article class="case"><div class="ch"><i>4.1</i><span>AI tool</span><span></span></div><h3>Readable</h3><p>Ask questions about business documents and SQL databases in plain English.</p><div class="tools">LLM, NLP, SQL</div></article>
+      <article class="case"><div class="ch"><i>4.2</i><span>Web app</span><span></span></div><h3>Analyze.AI</h3><p>Select a hard word in a research paper, get a simple explanation, and save it to your notes.</p><div class="tools">React, Node.js, ChatGPT API</div></article>
+      <article class="case"><div class="ch"><i>4.3</i><span>AI + blockchain</span><span></span></div><h3>Product authenticity check</h3><p>An image model checks product photos, and a smart contract acts on the result.</p><div class="tools">TensorFlow, OpenCV, Solidity</div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec pad" id="education">
+  <div class="wrap">
+    <div class="sh"><i>5</i><h2>Education and leadership</h2></div>
+    <div class="two">
+      <div><h3>Education</h3><ul class="list">
+        <li><b>M.S. Computer Science, Intelligent Systems</b><span class="when">May 2026</span><span>University of Texas at Dallas</span></li>
+        <li><b>B.S. Computer Science, GPA 3.7</b><span class="when">May 2025</span><span>UT Dallas, Collegium V Honors Program</span></li>
+        <li><b>Undergraduate Certificate in Data Science</b><span class="when">May 2024</span><span>UT Dallas</span></li>
+      </ul></div>
+      <div><h3>Leadership</h3><ul class="list">
+        <li><b>Supplemental Instruction Team Leader</b><span class="when">Since 2023</span><span>UT Dallas</span><p>Taught physics (mechanics), then led a team of 6 SI leaders with observations, feedback and weekly meetings.</p></li>
+        <li><b>Mentor, Artificial Intelligence Society</b><span class="when">2023–2024</span><span>UT Dallas</span><p>Guided student teams building AI projects from idea to demo.</p></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec pad" id="skills">
+  <div class="wrap">
+    <div class="sh"><i>6</i><h2>Skills</h2></div>
+    <div class="tbl"><table class="stack">
+      <thead><tr><th>Category</th><th>Tools</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Category"><b>Languages</b></td><td data-l="Tools">Python, Go, Java, C#/.NET, C++, C, SQL, PowerShell, Bash, JavaScript</td></tr>
+        <tr><td data-l="Category"><b>Web and APIs</b></td><td data-l="Tools">Node.js, Express.js, React, REST APIs, PHP</td></tr>
+        <tr><td data-l="Category"><b>Cloud and DevOps</b></td><td data-l="Tools">Azure (App Service, Automation, Monitor), AWS (S3, EC2, RDS), Cloudflare, Docker, Kubernetes, Jenkins, GitHub Actions, GitLab CI/CD, Azure DevOps</td></tr>
+        <tr><td data-l="Category"><b>Data and reporting</b></td><td data-l="Tools">MySQL, PostgreSQL, Azure SQL, Oracle, Power BI, Grafana, Excel, Pandas</td></tr>
+        <tr><td data-l="Category"><b>Business tools</b></td><td data-l="Tools">Power Apps, Power Automate, SharePoint, Copilot Studio, Zoho CRM, Zoho Flow, Jira, Confluence</td></tr>
+        <tr><td data-l="Category"><b>Ways of working</b></td><td data-l="Tools">Agile and Scrum, requirements, vendor coordination, technical documentation</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="sec pad" id="contact">
+  <div class="wrap">
+    <div class="sh"><i>7</i><h2>Contact</h2></div>
+    <div class="contact">
+      <div>
+        <h2>Ready for the next leg</h2>
+        <p>I'm looking for a full-time role in automation, integration, ERP or junior product work. Dallas–Fort Worth or relocation. U.S. Permanent Resident, authorized to work for any U.S. employer.</p>
+        <div class="acts"><a class="btn solid" href="mailto:vamapatil03@gmail.com">Email me</a><a class="btn line" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></div>
+      </div>
+      <div class="ways">
+        <div><span>Email</span>vamapatil03@gmail.com</div>
+        <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/vaidehi-patil-2003x4x13">vaidehi-patil-2003x4x13</a></div>
+        <div><span>GitHub</span><a href="https://github.com/vaidehipatill">vaidehipatill</a></div>
+        <div><span>Based in</span>Lewisville, Texas</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pad">
+  <div class="wrap"><span>© 2026 Vaidehi Patil</span><a href="#top">Back to top</a></div>
+</footer>
+
+<script>
+{
+const still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rose=document.getElementById('rose');
+let r='<svg viewBox="-100 -100 200 200"><circle r="92"/><circle r="70"/>';
+for(let a=0;a<360;a+=5){
+  const t=a*Math.PI/180,len=a%30===0?10:4,x1=92*Math.sin(t),y1=-92*Math.cos(t),x2=(92-len)*Math.sin(t),y2=-(92-len)*Math.cos(t);
+  r+=`<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}"/>`;
+}
+[['N',0],['E',90],['S',180],['W',270]].forEach(([l,a])=>{const t=a*Math.PI/180;r+=`<text x="${(76*Math.sin(t)).toFixed(1)}" y="${(-76*Math.cos(t)+3).toFixed(1)}" text-anchor="middle">${l}</text>`;});
+rose.innerHTML=r+'</svg>';
+if(!still){
+  document.querySelectorAll('.read b[data-n]').forEach(el=>{
+    const n=+el.dataset.n,p=el.dataset.p||'',s=el.dataset.s||'',t0=performance.now();
+    const step=t=>{const k=Math.min(1,(t-t0)/900),e=1-(1-k)**3;el.textContent=p+Math.round(n*e)+s;if(k<1)requestAnimationFrame(step);};
+    requestAnimationFrame(step);
+  });
+}
+const tabs=[...document.querySelectorAll('.tabs a')];
+const secs=tabs.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const prog=document.getElementById('prog');
+let ticking=false;
+const update=()=>{
+  ticking=false;
+  const line=window.innerHeight*.35;
+  let cur=null;
+  secs.forEach(s=>{if(s.getBoundingClientRect().top<=line)cur=s.id;});
+  if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;
+  tabs.forEach(a=>{if(cur&&a.getAttribute('href')==='#'+cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
+  const max=document.documentElement.scrollHeight-window.innerHeight;
+  prog.style.transform=`scaleX(${max>0?Math.min(1,window.scrollY/max):0})`;
+};
+window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+window.addEventListener('resize',update);
+update();
+}
+</script>
+</body>
+</html>
